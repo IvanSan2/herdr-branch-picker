@@ -1,0 +1,7 @@
+{
+  "place": "none",
+  "title": "Switch branch",
+  "version": "0.1.0",
+  "overlay": { "kind": "popup", "width": 320, "height": 520 },
+  "palette": [{ "title": "Switch branch", "command": "mod.open", "args": { "name": "branch-picker" }, "words": "git checkout branches" }]
+}
